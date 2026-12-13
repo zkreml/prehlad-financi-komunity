@@ -362,9 +362,9 @@ Datum,Popis,Částka,Měna,Typ
 2026-10-13,Příspěvek Miroslav Vrhel,200.0,CZK,příjem
 2026-10-13,Příspěvek Milan Hubáček,100.0,CZK,příjem
 2026-10-13,Příspěvek Adam Havelka,42.0,CZK,příjem
-2026-10-13,Zálohová faktura (ČSOB 198442284),-2475.66,CZK,výdaj
-2026-10-14,Nákup Belabel,-643.0,CZK,výdaj
-2026-10-14,Ubytování Airbnb,-1355.2,CZK,výdaj
+2026-10-13,Reklamní předměty OpenAlt (zálohová faktura),-2475.66,CZK,výdaj
+2026-10-14,Tisk triček OpenAlt Belabel,-643.0,CZK,výdaj
+2026-10-14,Ubytování Brno OpenAlt (Airbnb),-1355.2,CZK,výdaj
 2026-10-14,Příspěvek Miroslav Vrhel,200.0,CZK,příjem
 2026-10-15,Příspěvek Petr Skala @petr90 Mamutovo,100.0,CZK,příjem
 2026-10-15,Dar Oscloud Jan P.,200.0,CZK,příjem
@@ -376,7 +376,7 @@ Datum,Popis,Částka,Měna,Typ
 2026-10-16,Příjem Stripe ENTE,170.36,CZK,příjem
 2026-10-16,Dar Oscloud Jan Vlnas,100.0,CZK,příjem
 2026-10-16,Dar Oscloud Jan Zechovský,200.0,CZK,příjem
-2026-10-16,Příspěvek Mastodon @onga6,100.0,CZK,příjem
+2026-10-16,Příspěvek pan Wu,100.0,CZK,příjem
 2026-10-19,Platba Hetzner,-5318.9,CZK,výdaj
 2026-10-19,Na železo a na energii,1000.0,CZK,příjem
 2026-10-19,Příspěvek na OpenAlt Marián Kyral,500.0,CZK,příjem
@@ -384,6 +384,72 @@ Datum,Popis,Částka,Měna,Typ
 2026-10-19,Příspěvek D. Kolaja,111.0,CZK,příjem
 2026-10-19,Příspěvek Schmaker,400.0,CZK,příjem
 2026-10-19,Podpora OpenAlt Schmaker,250.0,CZK,příjem
-2026-10-20,Platba Revolut 22.27 EUR,-561.25,CZK,výdaj
+2026-10-20,Platba server Netcup,-561.25,CZK,výdaj
 2026-10-20,Příspěvek Michal Koutný,256.0,CZK,příjem
 2026-10-24,Platba server Contabo Mxchat,-722.53,CZK,výdaj
+2026-10-26,Příspěvek dnesukrajině,500.0,CZK,příjem
+2026-10-26,Příspěvek Oscloud Sešívaný,70.0,CZK,příjem
+2026-10-27,Příspěvek Otakar Nieder,350.0,CZK,příjem
+2026-10-27,Platba S3 úložiště Mamutovo IDrive E2,-134.83,CZK,výdaj
+2026-10-29,Příspěvek Tomáš Wachtarczyk,100.0,CZK,příjem
+2026-11-02,Platba domény web4u,-945.0,CZK,výdaj
+2026-11-02,Juraj Rusnačko podpora Oscloud,50.0,CZK,příjem
+2026-11-02,Příspěvek Zettl Josef,50.0,CZK,příjem
+2026-11-02,Ubytování Brno OpenAlt (doplatek Airbnb),-459.0,CZK,výdaj
+2026-11-03,Příspěvek @tritol128,512.0,CZK,příjem
+2026-11-04,Platba faktura 2026-05 David Šatek,69.0,CZK,příjem
+2026-11-04,Příspěvek Razemix,200.0,CZK,příjem
+2026-11-04,Podpora Oscloud Martin libera.sit,50.0,CZK,příjem
+2026-11-04,Dar Oscloud Robin B.,200.0,CZK,příjem
+2026-11-04,Platba překladač Mamutovo (Anthropic token na 5 měsíců),-546.76,CZK,výdaj
+2026-11-05,Příspěvek ZBNW Daniel Šnor,150.0,CZK,příjem
+2026-11-05,Podpora mxchat.cz - micaai,50.0,CZK,příjem
+2026-11-05,Příspěvek @ottovonwenkoff,150.0,CZK,příjem
+2026-11-05,Dar Oscloud J. Úlehla,1000.0,CZK,příjem
+2026-11-05,Platba FreeScout rozšíření GDPR,-139.0,CZK,výdaj
+2026-11-06,Dar František Řezáč,400.0,CZK,příjem
+2026-11-09,Dálniční známka cesta OpenAlt,-300.0,CZK,výdaj
+2026-11-10,Příspěvek @xcabal05,50.0,CZK,příjem
+2026-11-10,Podpora VHSky Viktor H.,200.0,CZK,příjem
+2026-11-11,Dar Infoek,1100.0,CZK,příjem
+2026-11-11,Nafta cesta OpenAlt,-2026.71,CZK,výdaj
+2026-11-12,Příspěvek Koubikovo,300.0,CZK,příjem
+2026-11-12,Příspěvek @rholas,101.01,CZK,příjem
+2026-11-13,Příspěvek Milan Hubáček,100.0,CZK,příjem
+2026-11-13,Příspěvek Sazy,100.0,CZK,příjem
+2026-11-13,Příspěvek Miroslav Vrhel,200.0,CZK,příjem
+2026-11-16,Příjem Stripe ENTE,171.76,CZK,příjem
+2026-11-16,Dar Oscloud Jan Zechovský,200.0,CZK,příjem
+2026-11-18,Na železo a na energii,1000.0,CZK,příjem
+2026-11-18,Dar přes Darujme.cz,48.15,CZK,příjem
+2026-11-18,Příspěvek Schmaker,400.0,CZK,příjem
+2026-11-18,Příspěvek D. Kolaja,111.0,CZK,příjem
+2026-11-18,Příspěvek Radek Bezvoda,50.0,CZK,příjem
+2026-11-18,Platba Hetzner,-4443.61,CZK,výdaj
+2026-11-18,Platba Backblaze S3 úložiště,-22.87,CZK,výdaj
+2026-11-20,Příspěvek Mastodon @onga6,100.0,CZK,příjem
+2026-11-23,Příspěvek mamutovo.cz Radovan Paška,139.0,CZK,příjem
+2026-11-23,Platba server Mamutovo a Netcup makni.cz,-1372.27,CZK,výdaj
+2026-11-24,Dar přes Darujme.cz,963.0,CZK,příjem
+2026-11-24,Příspěvek dnesukrajině,500.0,CZK,příjem
+2026-11-25,Příspěvek Oscloud Sešívaný,70.0,CZK,příjem
+2026-11-25,Platba server Contabo Mxchat,-599.32,CZK,výdaj
+2026-11-26,Platba faktura 2026-14 Tomáš Raděj,50.0,CZK,příjem
+2026-11-27,Příspěvek Tomáš Wachtarczyk,100.0,CZK,příjem
+2026-11-27,Příspěvek Otakar Nieder,350.0,CZK,příjem
+2026-11-30,Platba S3 úložiště IDrive E2 zálohy Mamutovo a OSCloud,-299.62,CZK,výdaj
+2026-12-01,Juraj Rusnačko podpora Oscloud,50.0,CZK,příjem
+2026-12-01,Příspěvek ZBNW,150.0,CZK,příjem
+2026-12-02,Příspěvek Zettl Josef,50.0,CZK,příjem
+2026-12-03,Příspěvek @tritol128,512.0,CZK,příjem
+2026-12-07,Dar František Řezáč,400.0,CZK,příjem
+2026-12-07,Dar Oscloud J. Úlehla,1000.0,CZK,příjem
+2026-12-07,Dar Oscloud Robin B.,200.0,CZK,příjem
+2026-12-07,Příspěvek na provoz Marián Kyral,500.0,CZK,příjem
+2026-12-08,Příspěvek @ottovonwenkoff,150.0,CZK,příjem
+2026-12-09,Platba DPH za Hetzner (FÚ Sokolov),-901.0,CZK,výdaj
+2026-12-10,Podpora VHSky Viktor H.,200.0,CZK,příjem
+2026-12-10,Příspěvek @xcabal05,50.0,CZK,příjem
+2026-12-11,Dar Infoek,1400.0,CZK,příjem
+2026-12-11,Příspěvek Razemix,200.0,CZK,příjem
+2026-12-11,Příspěvek Sazy,100.0,CZK,příjem
